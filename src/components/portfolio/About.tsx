@@ -21,7 +21,7 @@ export function About() {
               <div className="flex flex-wrap gap-6 pt-8 border-t border-border/50">
                 <div className="text-center">
                   <div className="text-2xl font-bold text-primary bg-gradient-to-br from-primary/15 to-primary/5 px-5 py-3 rounded-2xl shadow-sm inline-block border border-primary/10">
-                    9.06/10
+                    9.07/10
                   </div>
                   <div className="text-sm text-muted-foreground mt-2 font-medium">CGPA</div>
                 </div>
