@@ -121,7 +121,7 @@ export const projects: Project[] = [
     "PostgreSQL",
     "pgvector"
   ],
-  githubLink: "YOUR_GITHUB_REPOSITORY_URL",
+  githubLink: "https://github.com/anmol-tripathi83/Document-Intelligence-Rag",
   thumbnail: "/document-intelligence-rag.png",
 },
 ];
