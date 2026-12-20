@@ -27,7 +27,7 @@ export function About() {
                 </div>
                 <div className="text-center">
                   <div className="text-2xl font-bold text-primary bg-gradient-to-br from-primary/15 to-primary/5 px-5 py-3 rounded-2xl shadow-sm inline-block border border-primary/10">
-                    800+
+                    1000+
                   </div>
                   <div className="text-sm text-muted-foreground mt-2 font-medium">DSA Problem Solved</div>
                 </div>
@@ -38,7 +38,7 @@ export function About() {
                 <div className="absolute -inset-1 bg-gradient-to-r from-primary/30 to-accent/30 rounded-3xl blur-lg opacity-40 group-hover:opacity-60 transition-opacity" />
                 <div className="relative w-52 h-52 md:w-60 md:h-60 rounded-2xl overflow-hidden border-2 border-border/60 shadow-xl ring-2 ring-primary/10 transition-all duration-500 group-hover:scale-[1.02] group-hover:ring-primary/20">
                   <img
-                    src="/profile_photo.jpg"
+                    src="/profile_photo.png"
                     alt="Anmol Tripathi"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />

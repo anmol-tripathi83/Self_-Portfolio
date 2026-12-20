@@ -106,6 +106,24 @@ export const projects: Project[] = [
     githubLink: "https://github.com/anmol-tripathi83/DSA_INSTRUCTOR",
     thumbnail: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=450&fit=crop",
   },
+
+{
+  title: "Document Intelligence RAG System",
+  description:
+    "Full-stack AI-powered PDF Q&A platform that uses Retrieval-Augmented Generation (RAG) and semantic search to deliver document-grounded answers with verifiable page-level citations and secure user-specific document access.",
+  technologies: [
+    "React.js",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "Gemini API",
+    "Supabase",
+    "PostgreSQL",
+    "pgvector"
+  ],
+  githubLink: "YOUR_GITHUB_REPOSITORY_URL",
+  thumbnail: "/document-intelligence-rag.png",
+},
 ];
 
 export const skillCategories: SkillCategory[] = [
@@ -158,9 +176,9 @@ export const skillCategories: SkillCategory[] = [
 
 export const education: EducationItem[] = [
   {
-    title: "B.Tech in Computer Science",
+    title: "B.Tech in Computer Science and Engineering",
     institution: "Indian Institute of Information Technology, Sonepat",
-    score: "9.06/10",
+    score: "9.07/10",
     scoreLabel: "CGPA",
     period: "2023 – 2027",
     icon: "graduation",
@@ -186,13 +204,13 @@ export const education: EducationItem[] = [
 export const achievements: Achievement[] = [
   {
     title: "LeetCode",
-    description: "550+ problems solved",
+    description: "750+ problems solved",
     link: "https://leetcode.com/u/anmol8303",
     linkLabel: "View Profile",
   },
   {
     title: "CodeChef",
-    description: "3★ Coder (max rating 1612+)",
+    description: "3★ Coder (max rating 1667+)",
     link: "https://www.codechef.com/users/anmoltripathi8",
     linkLabel: "View Profile",
   },
@@ -229,5 +247,5 @@ export const socialLinks = {
   github: "https://github.com/anmol-tripathi83",
   email: "anmoltripathi8303@gmail.com",
   resume:
-    "https://drive.google.com/file/d/1q3datPv9LZMm4f5UdxOQxsPpCdYfA8Te/view?usp=sharing",
+    "new",
 };
